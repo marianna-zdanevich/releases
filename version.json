@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "url": "https://github.com/marianna-zdanevich/releases/releases/download/v1.4/LetIt.v.1.4.exe",
-  "sha256": "4bbbcec7caa22b0201610d9c2c899b5894ef92c3bc1c18cce8c8b18f164751e4",
-  "changelog": "Исправлена проверка обновлений — новые версии снова находятся корректно.\r\nСтатус паузы в трее теперь отображается на выбранном языке интерфейса.\r\nМелкие исправления в работе автообновления."
+  "url": "https://github.com/marianna-zdanevich/releases/releases/download/v1.4/LetIt.exe",
+  "sha256": "a9db4e08c6dce97351dbf4f225dd6c3fb6cc6501866f2ae5b1ae25213078c70f",
+  "changelog": "Правки имени"
 }
