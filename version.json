@@ -1,6 +1,6 @@
 {
-  "version": "1.4",
-  "url": "https://github.com/marianna-zdanevich/releases/releases/download/v1.4/LetIt.exe",
-  "sha256": "a9db4e08c6dce97351dbf4f225dd6c3fb6cc6501866f2ae5b1ae25213078c70f",
-  "changelog": "Правки имени"
+  "version": "1.5",
+  "url": "https://github.com/marianna-zdanevich/releases/releases/download/v1.5/LetIt.exe",
+  "sha256": "d87da490ddfa6c68973fb6e9836bb84c15f79213283a5e3e16a0511a362f8d3a",
+  "changelog": "Добавлены сосульки в снежный режим. \nДобавлены новые Сезоны: Сакура, Валентинки, Дождь, Листопад и Другой, с возможностью вставки своих изображений (конфетти по умолчанию).\nДобавлены новые случайные события. Переработана физика потревоженных элементов.\nДобавлена ссылка на Сообщество в Tg и ссылка на донат.\nДобавлен скролл на Настройки. Добавлена проверка на язык из Windows при первом запуске."
 }
